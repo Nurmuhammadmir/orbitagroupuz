@@ -1,13 +1,13 @@
 /* Orbita Group — форма заявки на сайте.
- * Заявка уходит на ваш Cloudflare Worker, а он пересылает её в Telegram-бот.
- * ВАЖНО: токен бота здесь НЕ хранится (иначе его мог бы скопировать любой посетитель).
- * Адрес вашего Worker вставьте в ENDPOINT ниже (инструкция — файл README.txt в папке с правками).
- * Пока ENDPOINT пустой, форма на сайте не показывается — ничего не ломается.
+ * Заявка уходит на /api/lead на нашем же сервере (сервис orbita-lead), а он пересылает её в Telegram-бот.
+ * ВАЖНО: токен бота здесь НЕ хранится (иначе его мог бы скопировать любой посетитель):
+ * он лежит только на сервере, в /etc/orbita-lead.env.
+ * Если ENDPOINT пустой, форма на сайте не показывается.
  */
 (function () {
   "use strict";
 
-  var ENDPOINT = ""; // ← например: "https://orbita-lead.ВАШ-ПОДДОМЕН.workers.dev"
+  var ENDPOINT = "https://orbitagroup.uz/api/lead";
   var CONVERSION = "AW-18395049728/wOLXCJLVu-0cEIDeuMNE"; // та же конверсия «Website lead», что и у звонков/Telegram
 
   if (!ENDPOINT || ENDPOINT.indexOf("https://") !== 0) return;
@@ -96,7 +96,23 @@
     return saved;
   }
 
+  // Откуда пришёл посетитель: запоминаем внешний сайт с первой страницы визита,
+  // иначе после перехода по страницам источником считался бы сам orbitagroup.uz.
+  function readRef() {
+    var ref = "";
+    try {
+      var host = document.referrer ? new URL(document.referrer).hostname : "";
+      if (host && host.replace(/^www\./, "") !== location.hostname.replace(/^www\./, "")) ref = host;
+    } catch (e) {}
+    try {
+      if (ref) sessionStorage.setItem("orbita_ref", ref);
+      else ref = sessionStorage.getItem("orbita_ref") || "";
+    } catch (e) {}
+    return ref;
+  }
+
   var attrib = readAttrib(); // запоминаем источник на первой странице визита
+  var entryRef = readRef();
   var started = Date.now();
 
   function el(tag, attrs, html) {
@@ -153,9 +169,8 @@
         page: location.pathname,
         lang: lang,
         attrib: attrib,
-        ref: ""
+        ref: entryRef
       };
-      try { if (document.referrer) payload.ref = new URL(document.referrer).hostname; } catch (e2) {}
 
       function fail() {
         btn.disabled = false;
