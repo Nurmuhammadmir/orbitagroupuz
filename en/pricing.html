@@ -19,7 +19,7 @@
 <meta name="twitter:image" content="https://orbitagroup.uz/og-cover.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=20260926">
+<link rel="stylesheet" href="/style.css?v=20261129">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -70,9 +70,9 @@
 </div></section>
 <section class="section"><div class="wrap">
   <div class="pricing-grid">
-    <div class="price-card"><div class="price-name">New Business</div><div class="price-desc">For startups and entrepreneurs who don't want to deal with accounting themselves.</div><div class="price-sum">from 1,500,000<small>&nbsp;UZS/month</small></div><div class="price-meta"><span>Up to 20 documents per month</span><span>Fewer than 3 employees</span><span>Tax: simplified regime</span></div><a href="tel:+998879419138" class="btn-secondary" style="text-align:center;">Choose plan</a></div>
-    <div class="price-card"><div class="price-name">Small Business</div><div class="price-desc">For small trading and service companies.</div><div class="price-sum">from 3,000,000<small>&nbsp;UZS/month</small></div><div class="price-meta"><span>Up to 50 documents per month</span><span>Up to 10 employees</span><span>Tax: simplified regime</span></div><a href="tel:+998879419138" class="btn-secondary" style="text-align:center;">Choose plan</a></div>
-    <div class="price-card featured"><div class="price-name">Medium & Large Business</div><div class="price-desc">For manufacturing companies, distributors and growing chains.</div><div class="price-sum">from 6,000,000<small>&nbsp;UZS/month</small></div><div class="price-meta"><span>From 50 documents per month</span><span>From 10 employees</span><span>Tax: general regime (VAT)</span><span>Exact price — after discussion</span></div><a href="tel:+998879419138" class="btn-primary" style="text-align:center;background:var(--brass);border-color:var(--brass);color:var(--ink);">Get a quote</a></div>
+    <div class="price-card"><div class="price-name">New Business</div><div class="price-desc">For startups and entrepreneurs who don't want to deal with accounting themselves.</div><div class="price-sum">from 1,500,000<small>&nbsp;UZS/month</small></div><div class="price-meta"><span>Up to 20 documents per month</span><span>Fewer than 3 employees</span><span>Tax regime: turnover tax</span></div><a href="tel:+998879419138" class="btn-secondary" style="text-align:center;">Choose plan</a></div>
+    <div class="price-card"><div class="price-name">Small Business</div><div class="price-desc">For small trading and service companies.</div><div class="price-sum">from 3,000,000<small>&nbsp;UZS/month</small></div><div class="price-meta"><span>Up to 50 documents per month</span><span>Up to 10 employees</span><span>Tax regime: turnover tax</span></div><a href="tel:+998879419138" class="btn-secondary" style="text-align:center;">Choose plan</a></div>
+    <div class="price-card featured"><div class="price-name">Medium & Large Business</div><div class="price-desc">For manufacturing companies, distributors and growing chains.</div><div class="price-sum">from 6,000,000<small>&nbsp;UZS/month</small></div><div class="price-meta"><span>From 50 documents per month</span><span>From 10 employees</span><span>Tax regime: general (VAT)</span><span>Exact price — after discussion</span></div><a href="tel:+998879419138" class="btn-primary" style="text-align:center;background:var(--brass);border-color:var(--brass);color:var(--ink);">Get a quote</a></div>
   </div>
   <p style="margin-top:26px;font-size:13px;color:var(--slate);">* A document means an invoice, contract, reconciliation statement, etc. 20% discount on the first month of service.</p>
 </div></section>
@@ -84,7 +84,7 @@
       <div class="calc-field">
         <label>Tax regime</label>
         <div class="calc-options" data-group="tax">
-          <button type="button" class="calc-opt active" data-value="0">Simplified</button>
+          <button type="button" class="calc-opt active" data-value="0">Turnover tax</button>
           <button type="button" class="calc-opt" data-value="2">General + VAT</button>
         </div>
       </div>
@@ -109,7 +109,7 @@
       <div class="eyebrow">Recommended plan</div>
       <div class="tier" id="calcTier">New Business</div>
       <div class="price" id="calcPrice">from 1,500,000 UZS/month</div>
-      <p class="hint" id="calcHint">Suitable for startups and entrepreneurs with minimal document flow on the simplified regime.</p>
+      <p class="hint" id="calcHint">Suitable for startups and entrepreneurs with minimal document flow on turnover tax.</p>
       <div class="btn-row">
         <a class="btn-primary" href="tel:+998879419138">Get a quote</a>
         <a class="btn-secondary" id="calcTelegram" href="https://t.me/orbitagroupuz" target="_blank" rel="noopener">Message us on Telegram</a>
@@ -120,8 +120,8 @@
 <script>
 (function(){
   var TIERS = [
-    {name:"New Business", price:"from 1,500,000 UZS/month", hint:"Suitable for startups and entrepreneurs with minimal document flow on the simplified regime."},
-    {name:"Small Business", price:"from 3,000,000 UZS/month", hint:"For small trading and service companies on the simplified regime with growing document flow."},
+    {name:"New Business", price:"from 1,500,000 UZS/month", hint:"Suitable for startups and entrepreneurs with minimal document flow on turnover tax."},
+    {name:"Small Business", price:"from 3,000,000 UZS/month", hint:"For small trading and service companies on turnover tax with growing document flow."},
     {name:"Medium & Large Business", price:"from 6,000,000 UZS/month", hint:"For companies on the general regime with VAT — the exact price is discussed individually based on your volume."}
   ];
   var state = {tax:0, staff:0, docs:0};
@@ -151,14 +151,14 @@
     });
   });
 
-  labels.tax = "Simplified"; labels.staff = "up to 3"; labels.docs = "up to 20";
+  labels.tax = "Turnover tax"; labels.staff = "up to 3"; labels.docs = "up to 20";
   recalc();
 })();
 </script>
 
-<section class="section alt" id="vychet-x2" style="padding:56px 0;"><div class="wrap" style="max-width:820px;"><h2 class="serif" style="font-size:26px;max-width:none;margin-bottom:14px;">From 2027, accounting costs can be deducted twice</h2><p style="font-size:16px;line-height:1.7;color:#232A26;margin-bottom:12px;">Presidential Decree No. UP-100 allows small businesses, from 1 January 2027, to deduct the costs of hiring accounting firms and tax consultants at double the amount. This applies where tax is calculated on profit (the general regime).</p><p style="margin:0;"><a href="/blog/skolko-stoit-buhgalter-tashkent-2026.html" style="color:var(--brass);font-weight:600;">How to calculate it — in our article (in Russian) &rarr;</a></p></div></section>
+<section class="section alt" id="vychet-x2" style="padding:56px 0;"><div class="wrap" style="max-width:820px;"><h2 class="serif" style="font-size:26px;max-width:none;margin-bottom:14px;">From 2027, accounting costs can be deducted twice</h2><p style="font-size:16px;line-height:1.7;color:#232A26;margin-bottom:12px;">Presidential Decree No. UP-100 allows small businesses, from 1 January 2027, to deduct the costs of hiring accounting firms and tax consultants at double the amount. This applies where tax is calculated on profit (the general regime).</p><p style="margin:0;"><a href="/en/blog/accountant-cost-tashkent-2026.html" style="color:var(--brass);font-weight:600;">How to calculate it — in our article &rarr;</a></p></div></section>
 <section class="cta-band"><div class="wrap"><h2 class="serif">Not sure which plan fits?</h2><p>Tell us your turnover and headcount — we'll pick the right format in a single call.</p>
-<div class="btn-row"><a class="btn-primary" href="tel:+998879419138">+998 87 941 91 38</a><a class="btn-secondary" href="https://t.me/orbitagroupuz">Message us on Telegram</a></div></div></section>
+<div class="btn-row"><a class="btn-primary" href="tel:+998879419138">Call us</a><a class="btn-secondary" href="https://t.me/orbitagroupuz">Message us on Telegram</a></div></div></section>
 
 <footer class="site">
   <div class="wrap">
@@ -227,6 +227,6 @@
   }
 })();
 </script>
-<script src="/orbita-lead.js?v=2" defer></script>
+<script src="/orbita-lead.js?v=20261129" defer></script>
 </body>
 </html>

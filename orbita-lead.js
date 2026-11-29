@@ -24,7 +24,7 @@
       standaloneText: "Напишите, что нужно, — перезвоним в рабочее время (Пн–Пт 09:00–18:00).",
       name: "Ваше имя",
       phone: "Телефон",
-      message: "Что нужно? (необязательно)",
+      message: "Расскажите о компании: число сотрудников и оборот",
       send: "Перезвоните мне",
       sending: "Отправляем…",
       ok: "Спасибо! Заявка отправлена — перезвоним в рабочее время (Пн–Пт 09:00–18:00).",
@@ -38,7 +38,7 @@
       standaloneText: "Nima kerakligini yozing — ish vaqtida qo'ng'iroq qilamiz (Du–Ju 09:00–18:00).",
       name: "Ismingiz",
       phone: "Telefon",
-      message: "Nima kerak? (ixtiyoriy)",
+      message: "Kompaniya haqida yozing: xodimlar soni va aylanma",
       send: "Menga qo'ng'iroq qiling",
       sending: "Yuborilmoqda…",
       ok: "Rahmat! Ariza yuborildi — ish vaqtida qo'ng'iroq qilamiz (Du–Ju 09:00–18:00).",
@@ -52,7 +52,7 @@
       standaloneText: "Tell us what you need — we'll call you back in business hours (Mon–Fri 09:00–18:00).",
       name: "Your name",
       phone: "Phone",
-      message: "What do you need? (optional)",
+      message: "Tell us about your company: number of employees and turnover",
       send: "Call me back",
       sending: "Sending…",
       ok: "Thank you! Your request was sent — we'll call you in business hours (Mon–Fri 09:00–18:00).",
@@ -68,9 +68,10 @@
     ".cta-band .lead-box .lead-title{max-width:none;margin:0 0 14px;color:#fff;font-size:15px;font-weight:600;text-align:center}" +
     ".lead-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}" +
     ".lead-form input[type=text],.lead-form input[type=tel]{width:100%;padding:15px 22px;font:inherit;font-size:15px;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.3);border-radius:999px;outline:none;transition:border-color .2s,background .2s}" +
-    ".lead-form input::placeholder{color:#B9BFCB}" +
-    ".lead-form input:focus{border-color:#2BAF7D;background:rgba(255,255,255,.13)}" +
-    ".lead-form input[name=message]{grid-column:1/-1}" +
+    ".lead-form textarea{width:100%;padding:15px 22px;font:inherit;font-size:15px;line-height:1.45;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.3);border-radius:22px;outline:none;resize:vertical;min-height:88px;transition:border-color .2s,background .2s}" +
+    ".lead-form input::placeholder,.lead-form textarea::placeholder{color:#B9BFCB}" +
+    ".lead-form input:focus,.lead-form textarea:focus{border-color:#2BAF7D;background:rgba(255,255,255,.13)}" +
+    ".lead-form textarea[name=message]{grid-column:1/-1}" +
     ".lead-form .lead-btn{grid-column:1/-1;justify-self:center;min-width:250px;cursor:pointer;font-family:inherit}" +
     ".lead-form .lead-btn[disabled]{opacity:.6;cursor:default}" +
     ".lead-hp{position:absolute!important;left:-9999px!important;top:auto!important;width:1px!important;height:1px!important;opacity:0!important;overflow:hidden!important}" +
@@ -132,7 +133,7 @@
       '<label class="lead-sr" for="lf-phone">' + t.phone + "</label>" +
       '<input id="lf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" placeholder="+998 __ ___ __ __" required>' +
       '<label class="lead-sr" for="lf-msg">' + t.message + "</label>" +
-      '<input id="lf-msg" name="message" type="text" maxlength="300" placeholder="' + t.message + '">' +
+      '<textarea id="lf-msg" name="message" rows="3" maxlength="300" placeholder="' + t.message + '"></textarea>' +
       '<input class="lead-hp" type="text" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">' +
       '<button class="btn-primary lead-btn" type="submit">' + t.send + "</button>";
     box.appendChild(form);

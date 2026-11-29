@@ -23,3 +23,19 @@
 @media(prefers-reduced-motion: reduce){
   .js .reveal{opacity:1!important;transform:none!important;transition:none!important;}
 }
+/* mobile header one line 2026-11-29 */
+@media(max-width:900px){
+header.site .wrap{flex-wrap:nowrap;gap:10px}
+header.site.nav-open .wrap{flex-wrap:wrap}
+header.site .logo{font-size:19px;white-space:nowrap;flex-shrink:1;min-width:0}
+header.site .hdr-right{gap:10px;flex-shrink:0}
+header.site .lang-switch{gap:4px;flex-wrap:nowrap}
+header.site .lang-switch a{padding:4px 9px;font-size:12px;white-space:nowrap}
+header.site .burger{margin-left:0;padding:4px}
+}
+@media(max-width:380px){
+header.site .wrap{padding-left:20px;padding-right:20px}
+header.site .logo{font-size:15px}
+header.site .hdr-right{gap:6px}
+header.site .lang-switch a{padding:4px 7px;font-size:11.5px}
+}
