@@ -37,13 +37,9 @@
     var tg = e.target.closest('a[href*="t.me/"]');
     if (call) {
       gtag('event', 'contact_click', {method: 'phone'});
-      e.preventDefault();
-      var go = function(){ if (go.done) return; go.done = 1; window.location = call.href; }; setTimeout(go, 800); gtag('event', 'conversion', {'send_to': 'AW-18395049728/wOLXCJLVu-0cEIDeuMNE', 'event_callback': go});
     }
     if (tg) {
       gtag('event', 'contact_click', {method: 'telegram'});
-      e.preventDefault();
-      var go = function(){ if (go.done) return; go.done = 1; window.location = tg.href; }; setTimeout(go, 800); gtag('event', 'conversion', {'send_to': 'AW-18395049728/wOLXCJLVu-0cEIDeuMNE', 'event_callback': go});
     }
   });
 </script>
@@ -65,7 +61,7 @@
 <section class="hero-v2 hero-manifesto"><div class="wrap">
   <h1 class="serif">Accounting & tax services in Uzbekistan.<br>Engineered to perfection.</h1>
   <p class="hero-sub">Accounting, tax and business registration in Tashkent: bookkeeping, reporting, e-invoices and tax consulting. Plans from 1,500,000 UZS per month, free first consultation.</p>
-  <div class="btn-row" style="justify-content:center;"><a class="btn-glossy" href="#roadmap">Launch the roadmap</a></div>
+  <div class="btn-row" style="justify-content:center;"><a class="btn-primary" href="/en/contact.html" data-lead>Get a consultation</a><a class="btn-secondary" href="#roadmap">Launch the roadmap</a></div>
   <div class="scroll-hint"><span>01 / Launch</span><i></i></div>
 </div></section>
 
@@ -225,6 +221,6 @@
   }
 })();
 </script>
-<script src="/orbita-lead.js?v=20261129" defer></script>
+<script src="/orbita-lead.js?v=20261212" defer></script>
 </body>
 </html>

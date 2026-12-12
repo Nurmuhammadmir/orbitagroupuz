@@ -38,13 +38,9 @@
     var tg = e.target.closest('a[href*="t.me/"]');
     if (call) {
       gtag('event', 'contact_click', {method: 'phone'});
-      e.preventDefault();
-      var go = function(){ if (go.done) return; go.done = 1; window.location = call.href; }; setTimeout(go, 800); gtag('event', 'conversion', {'send_to': 'AW-18395049728/wOLXCJLVu-0cEIDeuMNE', 'event_callback': go});
     }
     if (tg) {
       gtag('event', 'contact_click', {method: 'telegram'});
-      e.preventDefault();
-      var go = function(){ if (go.done) return; go.done = 1; window.location = tg.href; }; setTimeout(go, 800); gtag('event', 'conversion', {'send_to': 'AW-18395049728/wOLXCJLVu-0cEIDeuMNE', 'event_callback': go});
     }
   });
 </script>
@@ -237,6 +233,6 @@
   }
 })();
 </script>
-<script src="/orbita-lead.js?v=20261129" defer></script>
+<script src="/orbita-lead.js?v=20261212" defer></script>
 </body>
 </html>
