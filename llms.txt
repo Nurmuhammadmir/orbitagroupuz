@@ -3,18 +3,38 @@
 > Бухгалтерский аутсорсинг, налоговый консалтинг и регистрация бизнеса в Узбекистане. Полное бухгалтерское сопровождение для предпринимателей, малого, среднего и крупного бизнеса. Сайт доступен на русском, узбекском и английском языках; работаем по всему Узбекистану.
 
 Контакты: телефон +998 87 941 91 38, Telegram @orbitagroupuz, офис в Ташкенте.
+Основана в 2021 году; более 50 компаний на обслуживании, 18 специалистов. Штрафы и пени, начисленные из-за ошибки специалиста Orbita Group, возмещаются в полном размере (условие договора). Профессиональная ответственность застрахована; подтверждающие документы предоставляются по запросу.
 
 ## Услуги
-- [Бухгалтерское сопровождение](https://orbitagroup.uz/services/buhgalterskoe-soprovozhdenie.html): полное ведение бухгалтерии на аутсорсе
-- [Налоговое консультирование](https://orbitagroup.uz/services/nalogovoe-konsultirovanie.html): консультации по налогообложению: налог с оборота, общий режим, НДС
-- [Регистрация бизнеса](https://orbitagroup.uz/services/registratsiya-biznesa.html): регистрация компаний «под ключ» в Узбекистане
-- [Ликвидация предприятия](https://orbitagroup.uz/services/likvidatsiya-predpriyatiya.html)
-- [Кадровое делопроизводство и зарплата](https://orbitagroup.uz/services/kadry-i-zarplata.html)
-- [Восстановление бухгалтерского учёта](https://orbitagroup.uz/services/vosstanovlenie-buhucheta.html)
-- [Сопровождение налоговых проверок](https://orbitagroup.uz/services/soprovozhdenie-nalogovyh-proverok.html)
-- [Бухгалтерия для IT-компаний](https://orbitagroup.uz/services/buhgalteriya-dlya-it.html): включая льготы резидентов IT Park
-- [Бухгалтерия для строительных компаний](https://orbitagroup.uz/services/buhgalteriya-dlya-stroitelstva.html)
-- [ВЭД-сопровождение](https://orbitagroup.uz/services/ved-soprovozhdenie.html)
+- [Бухгалтерское сопровождение](https://orbitagroup.uz/services/buhgalterskoe-soprovozhdenie.html): бухгалтерия ООО на аутсорсе — учёт, налоги, отчётность, ЭСФ, зарплата и кадры; тарифы от 1 500 000 сум в месяц, первая консультация бесплатно
+- [Налоговое консультирование](https://orbitagroup.uz/services/nalogovoe-konsultirovanie.html): выбор режима (налог с оборота, упрощённый НДС 6% или общий режим), переход на НДС, проверка сделок, письменные выводы
+- [Регистрация бизнеса](https://orbitagroup.uz/services/registratsiya-biznesa.html): регистрация ООО и ИП «под ключ»: устав, ЭЦП, расчётный счёт, налоговый режим, иностранные учредители
+- [Ликвидация предприятия](https://orbitagroup.uz/services/likvidatsiya-predpriyatiya.html): добровольная ликвидация ООО, ликвидационный баланс, когда налоговая проверка не нужна (правила с ноября 2025)
+- [Кадровое делопроизводство и зарплата](https://orbitagroup.uz/services/kadry-i-zarplata.html): трудовые договоры, приказы, ЕНСТ, расчёт зарплаты и налогов с ФОТ, отпуска; входит в тариф
+- [Восстановление бухгалтерского учёта](https://orbitagroup.uz/services/vosstanovlenie-buhucheta.html): восстановление учёта за прошлые периоды, пересчёт налогов, уточнённая отчётность, амнистия «Второй шанс» до 31.12.2026
+- [Сопровождение налоговых проверок](https://orbitagroup.uz/services/soprovozhdenie-nalogovyh-proverok.html): ответы на уведомления и требования, камеральные и выездные проверки, возражения, обжалование
+- [Бухгалтерия для торговых компаний](https://orbitagroup.uz/services/buhgalteriya-dlya-torgovli.html): розница, опт и интернет-магазины, онлайн-касса и UzQR, ЭСФ, коды ИКПУ
+- [Бухгалтерия для производственных компаний](https://orbitagroup.uz/services/buhgalteriya-dlya-proizvodstva.html): калькуляция себестоимости, склад сырья и готовой продукции, НДС, зарплата
+- [Бухгалтерия для сферы услуг](https://orbitagroup.uz/services/buhgalteriya-dlya-uslug.html): консалтинг, маркетинг, логистика, клиники, образование и сервисные компании
+- [Бухгалтерия для IT-компаний](https://orbitagroup.uz/services/buhgalteriya-dlya-it.html): льготы резидентов IT Park, экспорт услуг и валютная выручка, ставка НДФЛ 7,5%
+- [Бухгалтерия для строительных компаний](https://orbitagroup.uz/services/buhgalteriya-dlya-stroitelstva.html): пообъектный учёт затрат, субподряд, материалы, НДС
+- [ВЭД-сопровождение](https://orbitagroup.uz/services/ved-soprovozhdenie.html): контракты в E-Contract, себестоимость импорта, НДС 0% на экспорт, валютные расчёты
+- [Ведение налогового учёта](https://orbitagroup.uz/services.html#nalogovyy-uchet): Налоговая база, расчёт налогов и декларации по вашему режиму (налог с оборота или общий режим с НДС) по первичным документам и регистрам.
+- [Разработка учётной политики компании](https://orbitagroup.uz/services.html#uchetnaya-politika): Закрепляем методы учёта, перечень первичных документов и порядок списания расходов, чтобы учёт был единообразным и выдерживал проверку.
+- [Составление актов сверки с контрагентами](https://orbitagroup.uz/services.html#akty-sverki): Регулярные сверки с контрагентами и бюджетом: находим расхождения и устраняем их до того, как они станут претензиями.
+- [Работа с банк-клиентом и подготовка ЭСФ](https://orbitagroup.uz/services.html#bank-klient-esf): Платёжные документы в банк-клиенте, выставление и приём электронных счетов-фактур, контроль зачёта НДС и рисков по ЭСФ.
+- [Оптимизация налоговой нагрузки (законными методами)](https://orbitagroup.uz/services.html#optimizatsiya-nalogov): Сравниваем режимы, правильно признаём расходы, используем льготы (резиденты IT Park, вычет расходов ×2 с 2027 года). Только законные методы.
+- [Переход с общего режима на налог с оборота и обратно](https://orbitagroup.uz/services.html#perehod-rezhimov): Считаем нагрузку, готовим уведомления и перенастраиваем учёт при переходе между налогом с оборота, упрощённым НДС 6% и общим режимом.
+- [Регистрация в качестве плательщика НДС](https://orbitagroup.uz/services.html#registratsiya-nds): Готовим и подаём документы на постановку на учёт плательщика НДС, настраиваем ЭСФ и учёт.
+- [Внутренний финансовый аудит](https://orbitagroup.uz/services.html#vnutrenniy-audit): Проверяем учёт и отчётность до налоговой: расхождения, ошибки, риски по ЭСФ и расчётам. Результат — письменный отчёт с рекомендациями.
+- [Перерегистрация предприятий](https://orbitagroup.uz/services.html#pereregistratsiya): Изменения в учредительных документах и реестре: название, участники и доли, руководитель, виды деятельности.
+- [Реорганизация юридического лица](https://orbitagroup.uz/services.html#reorganizatsiya): Слияние, присоединение, разделение, выделение или преобразование: документы, передаточный акт, расчёты с бюджетом и налоговые последствия.
+- [Изменение юридического адреса / уставного фонда](https://orbitagroup.uz/services.html#yuradres-ustavnoy-fond): Смена адреса или размера уставного капитала (фонда): решение участников, изменения в уставе, регистрация, уведомление налоговой и банка.
+- [Разрешение на привлечение иностранной рабочей силы](https://orbitagroup.uz/services.html#inostrannaya-rabochaya-sila): Документы и заявка на подтверждение права иностранного специалиста на работу — до подписания договора. У резидентов IT Park порядок другой.
+- [Консультации по разрешительным требованиям для бизнеса](https://orbitagroup.uz/services.html#razreshitelnye-trebovaniya): Определяем, нужны ли вашей деятельности лицензия, разрешение или уведомление, и помогаем собрать пакет: регистрация общества их не заменяет.
+- [Разработка бизнес-плана](https://orbitagroup.uz/services.html#biznes-plan): Бизнес-план для банка, инвестора или внутреннего планирования: описание проекта, затраты и выручка, налоги, окупаемость.
+- [Открытие нового расчётного счёта](https://orbitagroup.uz/services.html#raschetnyy-schet): Подготовка документов, открытие расчётного счёта и подключение банк-клиента, в том числе вместе с регистрацией компании.
+- [Оформление недвижимости/автотранспорта для юр. лиц](https://orbitagroup.uz/services.html#nedvizhimost-transport): Помощь в оформлении недвижимости и автотранспорта на юридическое лицо: документы, взаимодействие с госорганами, отражение в учёте.
 
 ## Тарифы
 - [Тарифы](https://orbitagroup.uz/pricing.html): три пакета — Новый бизнес (от 1 500 000 сум/мес), Малый бизнес (от 3 000 000 сум/мес), Средний и крупный бизнес (от 6 000 000 сум/мес, стоимость обсуждается индивидуально)
@@ -58,6 +78,38 @@
 - [Ликвидация ООО в Узбекистане: порядок и сроки, 2026](https://orbitagroup.uz/blog/likvidatsiya-ooo-uzbekistan-2026.html): Два способа закрыть компанию, шаги по порядку, сроки и четыре случая, когда налоговая проверка при ликвидации не нужна.
 - [UzQR и онлайн-касса: что обязательно в 2026 году](https://orbitagroup.uz/blog/onlayn-kassa-i-uzqr-2026.html): Единый QR для юрлиц с 1 июля, спецкод для ИП и самозанятых, онлайн-касса и комиссия 0,65%: кому что обязательно.
 - [Найм иностранцев в Узбекистане: подтверждение и налоги, 2026](https://orbitagroup.uz/blog/inostrannye-rabotniki-v-uzbekistane-2026.html): Подтверждение права на работу до договора, НДФЛ 12%, соцналог 12%, ИНПС и особый порядок для IT Park: пошаговая схема.
+
+## Xizmatlar (UZ, o'zbekcha)
+Orbita Group 2021-yildan beri ishlaydi; 50 dan ortiq kompaniyaga xizmat ko'rsatadi, jamoada 18 mutaxassis. Orbita Group mutaxassisining xatosi tufayli hisoblangan jarima va penyalar to'liq hajmda qoplanadi (shartnoma sharti). Kasbiy javobgarlik sug'urtalangan.
+- [Buxgalteriya xizmati (autsorsing)](https://orbitagroup.uz/uz/services/buhgalterskoe-soprovozhdenie.html): MChJ uchun to'liq buxgalteriya — hisob, soliqlar, hisobotlar, ESF, ish haqi va kadrlar; tariflar oyiga 1 500 000 so'mdan, birinchi konsultatsiya bepul
+- [Soliq maslahati](https://orbitagroup.uz/uz/services/nalogovoe-konsultirovanie.html): rejim tanlash (aylanmadan soliq, soddalashtirilgan QQS 6% yoki umumiy tizim), QQSga o'tish, bitimlarni tekshirish, yozma xulosalar
+- [Biznesni ro'yxatdan o'tkazish](https://orbitagroup.uz/uz/services/registratsiya-biznesa.html): MChJ va YaTTni «kalit topshirish» tamoyilida ro'yxatdan o'tkazish: ustav, ERI, hisobvaraq, soliq rejimi, xorijiy ta'sischilar
+- [Korxonani tugatish](https://orbitagroup.uz/uz/services/likvidatsiya-predpriyatiya.html): MChJni ixtiyoriy tugatish, tugatish balansi, soliq tekshiruvi qachon o'tkazilmaydi (2025-yil noyabridan qoidalar)
+- [Kadrlar va ish haqi](https://orbitagroup.uz/uz/services/kadry-i-zarplata.html): mehnat shartnomalari, buyruqlar, YaMMT, ish haqi va FOT soliqlari hisobi, ta'tillar; tarifga kiradi
+- [Buxgalteriya hisobini tiklash](https://orbitagroup.uz/uz/services/vosstanovlenie-buhucheta.html): o'tgan davrlar hisobini tiklash, soliqlarni qayta hisoblash, aniqlashtirilgan hisobot, 2026-yil 31-dekabrgacha «Ikkinchi imkoniyat» amnistiyasi
+- [Soliq tekshiruvlariga hamrohlik](https://orbitagroup.uz/uz/services/soprovozhdenie-nalogovyh-proverok.html): xabarnoma va talabnomalarga javob, kameral va joyiga chiqib tekshiruvlar, e'tirozlar, shikoyat
+- [Savdo uchun buxgalteriya](https://orbitagroup.uz/uz/services/buhgalteriya-dlya-torgovli.html): chakana va ulgurji savdo, onlayn-do'konlar, onlayn-kassa va UzQR, ESF
+- [Ishlab chiqarish uchun buxgalteriya](https://orbitagroup.uz/uz/services/buhgalteriya-dlya-proizvodstva.html): tannarx kalkulyatsiyasi, xomashyo va tayyor mahsulot ombori, QQS, ish haqi
+- [Xizmat ko'rsatish sohasi uchun buxgalteriya](https://orbitagroup.uz/uz/services/buhgalteriya-dlya-uslug.html): konsalting, marketing, logistika, klinikalar, ta'lim va servis kompaniyalari
+- [IT kompaniyalar uchun buxgalteriya](https://orbitagroup.uz/uz/services/buhgalteriya-dlya-it.html): IT Park rezidentlari imtiyozlari, xizmatlar eksporti va valyuta tushumi, 7,5% stavka
+- [Qurilish uchun buxgalteriya](https://orbitagroup.uz/uz/services/buhgalteriya-dlya-stroitelstva.html): obyektlar bo'yicha xarajatlar hisobi, subpudrat, materiallar, QQS
+- [TIF hamrohligi](https://orbitagroup.uz/uz/services/ved-soprovozhdenie.html): E-Contract, import tannarxi, eksportda 0% QQS, valyuta hisob-kitoblari
+- [Soliq hisobini yuritish](https://orbitagroup.uz/uz/services.html#nalogovyy-uchet): Soliq bazasi, soliqlarni hisoblash va deklaratsiyalar sizning rejimingiz (aylanmadan soliq yoki QQS bilan umumiy tizim) bo'yicha, birlamchi hujjatlar va registrlar asosida.
+- [Hisob siyosatini ishlab chiqish](https://orbitagroup.uz/uz/services.html#uchetnaya-politika): Hisob usullarini, birlamchi hujjatlar ro'yxatini va xarajatlarni hisobdan chiqarish tartibini mustahkamlaymiz: hisob bir xil bo'lishi va tekshiruvga dosh berishi uchun.
+- [Kontragentlar bilan akt solishtirish](https://orbitagroup.uz/uz/services.html#akty-sverki): Kontragentlar va byudjet bilan muntazam solishtirishlar: nomuvofiqliklarni da'voga aylanmasidan oldin topamiz va bartaraf etamiz.
+- [Bank-klient bilan ishlash va ESF tayyorlash](https://orbitagroup.uz/uz/services.html#bank-klient-esf): Bank-klientda to'lov hujjatlari, elektron hisob-fakturalarni rasmiylashtirish va qabul qilish, QQSni hisobga olish va ESF xavflarini nazorat qilish.
+- [Soliq yukini optimallashtirish (qonuniy usullar)](https://orbitagroup.uz/uz/services.html#optimizatsiya-nalogov): Rejimlarni solishtiramiz, xarajatlarni to'g'ri tan olamiz, imtiyozlardan foydalanamiz (IT Park rezidentlari, 2027-yildan xarajatlarni ×2 ayirish). Faqat qonuniy usullar.
+- [Umumiy tizimdan aylanmadan soliqqa o'tish va aksincha](https://orbitagroup.uz/uz/services.html#perehod-rezhimov): Aylanmadan soliq, soddalashtirilgan QQS 6% va umumiy tizim o'rtasida o'tishda yukni hisoblaymiz, xabarnomalarni tayyorlaymiz va hisobni qayta sozlaymiz.
+- [QQS to'lovchisi sifatida ro'yxatdan o'tish](https://orbitagroup.uz/uz/services.html#registratsiya-nds): QQS to'lovchisi sifatida hisobga turish hujjatlarini tayyorlaymiz va topshiramiz, ESF va hisobni sozlaymiz.
+- [Ichki audit](https://orbitagroup.uz/uz/services.html#vnutrenniy-audit): Hisob va hisobotlarni soliq organidan oldin tekshiramiz: nomuvofiqliklar, xatolar, ESF va hisob-kitoblar bo'yicha xavflar. Natija — tavsiyalar bilan yozma hisobot.
+- [Korxonalarni qayta ro'yxatdan o'tkazish](https://orbitagroup.uz/uz/services.html#pereregistratsiya): Ta'sis hujjatlari va reyestrdagi o'zgarishlar: nom, ishtirokchilar va ulushlar, rahbar, faoliyat turlari.
+- [Yuridik shaxsni qayta tashkil etish](https://orbitagroup.uz/uz/services.html#reorganizatsiya): Birlashtirish, qo'shib yuborish, bo'lish, ajratib chiqarish yoki o'zgartirish: hujjatlar, topshirish dalolatnomasi, byudjet bilan hisob-kitoblar va soliq oqibatlari.
+- [Yuridik manzil / ustav fondini o'zgartirish](https://orbitagroup.uz/uz/services.html#yuradres-ustavnoy-fond): Manzil yoki ustav kapitali (fondi) miqdorini o'zgartirish: ishtirokchilar qarori, ustavga o'zgartirishlar, ro'yxatdan o'tkazish, soliq organi va bankni xabardor qilish.
+- [Chet el ishchi kuchini jalb qilish uchun ruxsatnoma](https://orbitagroup.uz/uz/services.html#inostrannaya-rabochaya-sila): Xorijiy mutaxassisning ishlash huquqini tasdiqlash uchun hujjatlar va ariza — shartnoma imzolashdan oldin. IT Park rezidentlarida tartib boshqacha.
+- [Biznes uchun ruxsat talablari bo'yicha konsultatsiya](https://orbitagroup.uz/uz/services.html#razreshitelnye-trebovaniya): Faoliyatingiz uchun litsenziya, ruxsatnoma yoki xabarnoma kerak-kerakmasligini aniqlaymiz va to'plamni yig'ishga yordam beramiz: jamiyatni ro'yxatdan o'tkazish ularni almashtirmaydi.
+- [Biznes-reja ishlab chiqish](https://orbitagroup.uz/uz/services.html#biznes-plan): Bank, investor yoki ichki rejalashtirish uchun biznes-reja: loyiha tavsifi, xarajat va tushum, soliqlar, qoplanish muddati.
+- [Yangi hisob-kitob raqamini ochish](https://orbitagroup.uz/uz/services.html#raschetnyy-schet): Hujjatlarni tayyorlash, hisob-kitob hisobvarag'ini ochish va bank-klientni ulash, shu jumladan kompaniyani ro'yxatdan o'tkazish bilan birga.
+- [Yuridik shaxslar uchun ko'chmas mulk/transport rasmiylashtirish](https://orbitagroup.uz/uz/services.html#nedvizhimost-transport): Yuridik shaxsga ko'chmas mulk va avtotransportni rasmiylashtirishga yordam: hujjatlar, davlat organlari bilan hamkorlik, hisobda aks ettirish.
 
 ## Maqolalar (UZ, o'zbekcha)
 - [«Ikkinchi imkoniyat» amnistiyasi: penyani 2026-yil 31-dekabrgacha hisobdan chiqarish](https://orbitagroup.uz/uz/blog/amnistiya-vtoroy-shans-2026.html): Nima hisobdan chiqariladi, amnistiya nimani qilmaydi va qarzlarni penyasiz yopish uchun dekabrda nimaga ulgurish kerak.
@@ -124,18 +176,38 @@ Orbita Group не занимается трудоустройством или �
 
 ## English (English version of the site)
 Orbita Group is an accounting outsourcing, tax consulting and business registration company in Tashkent, Uzbekistan. Phone: +998 87 941 91 38, Telegram: @orbitagroupuz, office: 25 Shahrisabz Street, Tashkent.
+Founded in 2021; more than 50 companies served, 18 specialists. Fines and penalties caused by an error of an Orbita Group specialist are reimbursed in full (a contract term). Professional liability is insured; supporting documents are available on request.
 
 - [Home](https://orbitagroup.uz/en/)
-- [Accounting outsourcing](https://orbitagroup.uz/en/services/accounting-outsourcing.html): full bookkeeping and tax accounting outsourced, no in-house accountant needed
-- [Tax consulting](https://orbitagroup.uz/en/services/tax-consulting.html): choosing between turnover tax and the general (VAT) regime, lawful tax optimization
-- [Company registration](https://orbitagroup.uz/en/services/company-registration.html): turnkey LLC and sole proprietorship registration in Uzbekistan, including foreign founders
-- [Company liquidation](https://orbitagroup.uz/en/services/company-liquidation.html)
-- [HR and payroll](https://orbitagroup.uz/en/services/hr-and-payroll.html)
-- [Accounting restoration](https://orbitagroup.uz/en/services/accounting-restoration.html)
-- [Tax audit support](https://orbitagroup.uz/en/services/tax-audit-support.html)
-- [Accounting for IT companies](https://orbitagroup.uz/en/services/accounting-for-it-companies.html): including IT Park resident benefits
-- [Accounting for construction companies](https://orbitagroup.uz/en/services/accounting-for-construction.html)
-- [Import and export accounting](https://orbitagroup.uz/en/services/import-export-accounting.html)
+- [Accounting outsourcing](https://orbitagroup.uz/en/services/accounting-outsourcing.html): full bookkeeping, tax accounting, reporting, e-invoices (ESF), payroll and HR for LLCs, plans from 1,500,000 UZS/month, free first consultation
+- [Tax consulting](https://orbitagroup.uz/en/services/tax-consulting.html): choosing between turnover tax, simplified 6% VAT and the general regime, switching to VAT, deal checks, written conclusions
+- [Company registration](https://orbitagroup.uz/en/services/company-registration.html): turnkey LLC and sole proprietorship registration in Uzbekistan: charter, e-signature, bank account, tax regime, foreign founders
+- [Company liquidation](https://orbitagroup.uz/en/services/company-liquidation.html): voluntary LLC liquidation, liquidation balance sheet, when no tax audit is needed (rules since November 2025)
+- [HR and payroll](https://orbitagroup.uz/en/services/hr-and-payroll.html): employment contracts, orders, ENST, payroll and payroll taxes, leave; included in the plan
+- [Accounting restoration](https://orbitagroup.uz/en/services/accounting-restoration.html): restoring books for past periods, recalculating taxes, amended returns, the Second Chance amnesty until 31.12.2026
+- [Tax audit support](https://orbitagroup.uz/en/services/tax-audit-support.html): replies to notices and requirements, desk and field audits, objections, appeals
+- [Accounting for retail and trade](https://orbitagroup.uz/en/services/accounting-for-retail-and-trade.html): shops, wholesale and online stores, online cash registers and UzQR, e-invoices, product codes
+- [Accounting for manufacturers](https://orbitagroup.uz/en/services/accounting-for-manufacturers.html): cost calculation, raw-material and finished-goods warehouse, VAT, payroll
+- [Accounting for service companies](https://orbitagroup.uz/en/services/accounting-for-service-companies.html): consulting, marketing, logistics, clinics, education and service businesses
+- [Accounting for IT companies](https://orbitagroup.uz/en/services/accounting-for-it-companies.html): IT Park resident benefits, service exports and foreign-currency revenue, 7.5% income tax rate
+- [Accounting for construction companies](https://orbitagroup.uz/en/services/accounting-for-construction.html): project-by-project cost accounting, subcontracting, materials, VAT
+- [Import and export accounting](https://orbitagroup.uz/en/services/import-export-accounting.html): E-Contract registration, import cost, 0% VAT on exports, foreign-currency settlements
+- [Tax accounting](https://orbitagroup.uz/en/services.html#nalogovyy-uchet): Tax base, tax calculation and returns for your regime (turnover tax or the general regime with VAT), based on primary documents and registers.
+- [Drafting the company's accounting policy](https://orbitagroup.uz/en/services.html#uchetnaya-politika): We fix the accounting methods, the list of primary documents and the rules for writing off expenses so that the books are consistent and stand up to an audit.
+- [Preparing reconciliation statements with counterparties](https://orbitagroup.uz/en/services.html#akty-sverki): Regular reconciliations with counterparties and the budget: we find discrepancies and fix them before they turn into claims.
+- [Bank-client work and e-invoice (ESF) preparation](https://orbitagroup.uz/en/services.html#bank-klient-esf): Payment documents in online banking, issuing and receiving electronic invoices, control of VAT offsets and ESF risks.
+- [Tax burden optimization (by lawful methods)](https://orbitagroup.uz/en/services.html#optimizatsiya-nalogov): We compare regimes, recognise expenses correctly and use benefits (IT Park residents, ×2 expense deduction from 2027). Lawful methods only.
+- [Switching from the general regime to turnover tax and back](https://orbitagroup.uz/en/services.html#perehod-rezhimov): We calculate the burden, prepare notifications and reconfigure the books when moving between turnover tax, simplified 6% VAT and the general regime.
+- [VAT payer registration](https://orbitagroup.uz/en/services.html#registratsiya-nds): We prepare and file the documents for VAT payer registration and set up ESF and the books.
+- [Internal financial audit](https://orbitagroup.uz/en/services.html#vnutrenniy-audit): We review the books and returns before the tax office does: discrepancies, errors, ESF and settlement risks. The result is a written report with recommendations.
+- [Company re-registration](https://orbitagroup.uz/en/services.html#pereregistratsiya): Changes to founding documents and the register: name, participants and shares, director, types of activity.
+- [Legal entity reorganization](https://orbitagroup.uz/en/services.html#reorganizatsiya): Merger, accession, division, separation or transformation: documents, transfer act, settlements with the budget and tax consequences.
+- [Changing the legal address / charter capital](https://orbitagroup.uz/en/services.html#yuradres-ustavnoy-fond): Changing the address or the size of the charter capital (fund): the participants' decision, charter amendments, registration, notifying the tax office and the bank.
+- [Work permits for hiring foreign workers](https://orbitagroup.uz/en/services.html#inostrannaya-rabochaya-sila): Documents and the application to confirm a foreign specialist's right to work, before the contract is signed. IT Park residents follow a different procedure.
+- [Consultations on licensing and permit requirements for business](https://orbitagroup.uz/en/services.html#razreshitelnye-trebovaniya): We determine whether your activity needs a licence, permit or notification and help assemble the package: registering a company does not replace them.
+- [Business plan development](https://orbitagroup.uz/en/services.html#biznes-plan): A business plan for a bank, an investor or your own planning: project description, costs and revenue, taxes, payback.
+- [Opening a new bank account](https://orbitagroup.uz/en/services.html#raschetnyy-schet): Preparing documents, opening a current account and connecting online banking, including together with company registration.
+- [Registering real estate and vehicles for legal entities](https://orbitagroup.uz/en/services.html#nedvizhimost-transport): Help with registering real estate and vehicles in the name of a legal entity: documents, dealings with government bodies, recording in the books.
 - [Pricing](https://orbitagroup.uz/en/pricing.html): New Business from 1,500,000 UZS/month, Small Business from 3,000,000 UZS/month, Medium and Large Business from 6,000,000 UZS/month (individual quote)
 - [Blog](https://orbitagroup.uz/en/blog/index.html): practical guides on accounting, taxes and business registration in Uzbekistan
 - [About us](https://orbitagroup.uz/en/about.html), [Contact](https://orbitagroup.uz/en/contact.html), [FAQ](https://orbitagroup.uz/en/faq.html)
